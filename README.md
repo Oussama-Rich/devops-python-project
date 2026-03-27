@@ -1,31 +1,28 @@
-# DevOps Mini Project
+# DevOps Python Project
 
-## 📌 Description
-This project implements a CI/CD pipeline for a multi-container application using DevOps tools.
+## Description
+This project implements a CI/CD pipeline using a Python Flask application.
 
-## 🧱 Architecture
-- Node.js backend (Express)
-- MongoDB database
+## Architecture
+- Backend: Flask
+- Database: PostgreSQL
 - Docker & Docker Compose
 
-## ⚙️ Tools Used
-- GitHub → Source code management
-- GitHub Actions → Continuous Integration
-- Jenkins → CI/CD pipeline orchestration
-- Docker → Containerization
-- Docker Compose → Multi-container orchestration
-- SonarQube → Code quality (concept)
-- Slack → Notifications (concept)
-- Webhook → GitHub triggers Jenkins
+## Tools
+- GitHub
+- GitHub Actions
+- Jenkins
+- Docker
+- SonarQube (concept)
+- Slack (concept)
 
-## 🔄 CI/CD Pipeline
-1. Developer pushes code to GitHub
-2. GitHub Actions runs tests
-3. Webhook triggers Jenkins
-4. Jenkins builds Docker image
-5. Application is deployed with Docker Compose
+## Pipeline
+1. Push to GitHub
+2. CI with GitHub Actions
+3. Jenkins pipeline triggered
+4. Docker build
+5. Deployment with Docker Compose
 
-## ▶️ How to Run
-```bash
-docker build -t devops-app .
+## Run
+docker build -t python-devops-app .
 docker-compose up

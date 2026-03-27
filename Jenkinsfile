@@ -4,13 +4,13 @@ pipeline {
     stages {
         stage('Clone') {
             steps {
-                git 'https://github.com/ilyas-houari/mini-devops-project.git'
+                git 'https://github.com/FRIEND_USERNAME/devops-python-project.git'
             }
         }
 
         stage('Build Docker') {
             steps {
-                sh 'docker build -t devops-app .'
+                sh 'docker build -t python-devops-app .'
             }
         }
 
@@ -23,10 +23,10 @@ pipeline {
 
     post {
         success {
-            echo 'Build success'
+            echo 'Build success ✅'
         }
         failure {
-            echo 'Build failed'
+            echo 'Build failed ❌'
         }
     }
 }

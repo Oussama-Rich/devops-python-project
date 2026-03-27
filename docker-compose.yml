@@ -4,9 +4,9 @@ services:
   app:
     build: .
     ports:
-      - "3000:3000"
+      - "5000:5000"
 
   db:
-    image: mongo
+    image: postgres
     ports:
-      - "27017:27017"
+      - "5432:5432"
