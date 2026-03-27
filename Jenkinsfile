@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Clone') {
             steps {
-                git 'https://github.com/FRIEND_USERNAME/devops-python-project.git'
+                git 'https://github.com/Oussama-Rich/devops-python-project.git'
             }
         }
 
